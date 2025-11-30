@@ -1,0 +1,35 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
+*.sock
+*.tmp
+
+# Build artifacts
+/dist/
+/build/
+
+# Documentation archive (progress notes)
+/docs/archive/
+
+# Assets (if generated)
+/assets/*.png
+/assets/*.svg
